@@ -1,0 +1,20 @@
+﻿@model ServiceMonitoringMVC.Models.Service
+
+@{
+    ViewData["Title"] = "Add New Service";
+}
+
+<h2>Add New Service</h2>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label for="Name">Service Name</label>
+        <input asp-for="Name" class="form-control" required />
+    </div>
+    <div class="form-group">
+        <label for="Url">Service URL</label>
+        <input asp-for="Url" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-success">Save</button>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</form>
